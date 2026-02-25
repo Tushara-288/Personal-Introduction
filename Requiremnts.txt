@@ -1,0 +1,4 @@
+# Python Standard Library (built-in)
+# input() for taking user input
+# print() for displaying output
+# f-strings for formatted text
